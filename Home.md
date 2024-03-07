@@ -39,11 +39,14 @@ As soon as I slow down the movement of the people, the big oscillations disappea
 Only two Nuget dependencies of Scotplot remaining:
  - System.Drawing.Common 4.7.2
  - System.Numerics.Vectors 4.5.0
-<br>
+
 Everything else is in the Source Code!
 Binarys much smaller about 2 MB.  
+Rendering changed from SkiaSharp Library to Fast Bitmap for less overhad.
 <br>
-Rendering changed from SkiaSharp Library to Fast Bitmap for less overhad
+<br>
 
-<br>
+**Performance To Doos**
+<br>When using a large 3000x3000 raster field or a large number of viruses/humans, the APP no longer responds.
+<br>Long loading time when initializing FastBitmap with a large grid field.<br>
 
