@@ -11,6 +11,16 @@ So what is special about this simulation?
 Most other simulations already assume the droplet theory, this one does not.
 
 **Forked from virus2spread and implemented a very simple virus reproduction and immune system.**
+** Better code readability, Nuget dependencies removed, source of Nuget packages included **
+
+The only two remaining Nuget dependencies of Scotplot:
+ - System.Drawing.Common 4.7.2
+ - System.Numerics.Vectors 4.5.0
+
+Everything else is in the Source Code!
+Binarys much smaller about 2 MB.  
+
+Rendering changed from SkiaSharp Library to Fast Bitmap
 
 
 **For certain parameters, a damped oscillation results solely from the internal properties of this simple model.**
