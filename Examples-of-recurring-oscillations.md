@@ -16,15 +16,13 @@ The number of the initial virus population has hardly any influence.
 
 ## **Animated GIF**
 <br>
-VirusInfectionDurationDays 35, ReinfectionRate 1:
+VirusInfectionDurationDays 35, ReinfectionRate 100 VirusNumberReproducedPerIteration 3:
 <br>
 <img src="https://github.com/gitfrid/virus4spread/blob/cbb5aafd0013ba657c6d9457e5fdd46be8050021/VirusSpreadDokumentation/samples/Virus4spread%20sample%20FF%20small.gif" width="1200" height="auto">
 <br>
 
 
 ## **Sample**
-<br>
-VirusInfectionDurationDays 35, ReinfectionRate 1:
 <br>
 <img src="https://github.com/gitfrid/virus4spread/blob/cbb5aafd0013ba657c6d9457e5fdd46be8050021/VirusSpreadDokumentation/samples/Virus4spread_Sample.png" width="800" height="auto">
 <br>
