@@ -62,7 +62,7 @@ iteration,&nbsp;</font></p>
 <p style="line-height: 100%; margin-bottom: 0cm;" lang="en-GB"><font face="Arial, sans-serif">by randomly selecting a tuple from a fixed set of tuples
 at each iteration.
 <br>
-<img src="https://github.com/gitfrid/virus3spread/blob/0d245c4b31eb24705ffd4f5b62996e682f5d519f/Dokumentation/ModelRules/Move%20Rates.png" width="600" height="auto">
+<img src="https://github.com/gitfrid/virus4spread/blob/5892c33c2a3a4e6ceb4538cf6b3e5cf4907eb2df/VirusSpreadDokumentation/ModelRules/Move%20Rates.png" width="600" height="auto">
 <br>
 <br>
 At each iteration, a tuple is randomly selected from the set.
@@ -74,13 +74,13 @@ can move back to the home coordinate every x-th iteration if PersenMoveHomeActiv
 &nbsp;<br>
 Where x is an integer. This can be used to approximate the daily occupational traffic.</font></p>
 <br>
-<img src="https://github.com/gitfrid/virus3spread/blob/0d245c4b31eb24705ffd4f5b62996e682f5d519f/Dokumentation/ModelRules/move%20range.png" width="400" height="auto">
+<img src="https://github.com/gitfrid/virus4spread/blob/5892c33c2a3a4e6ceb4538cf6b3e5cf4907eb2df/VirusSpreadDokumentation/ModelRules/move%20range.png" width="400" height="auto">
 <br>
 <p style="line-height: 100%; margin-bottom: 0cm;" lang="en-GB">
 <font face="Arial, sans-serif"></font></p>
 <p style="line-height: 100%; margin-bottom: 0cm;" lang="en-GB"><font face="Arial, sans-serif">Green arrow move back home is true</font></p>
 <br>
-<img src="https://github.com/gitfrid/virus3spread/blob/0d245c4b31eb24705ffd4f5b62996e682f5d519f/Dokumentation/ModelRules/Global%20Movement.png" width="400" height="auto">
+<img src="https://github.com/gitfrid/virus4spread/blob/5892c33c2a3a4e6ceb4538cf6b3e5cf4907eb2df/VirusSpreadDokumentation/ModelRules/Global%20Movement.png" width="400" height="auto">
 <br>
 <br>
 <br>
@@ -93,7 +93,7 @@ If one or more people on the same coordinate encounter a virus, they all become
 infected.
 <br>
 <br>
-<img src="https://github.com/gitfrid/virus3spread/blob/0d245c4b31eb24705ffd4f5b62996e682f5d519f/Dokumentation/ModelRules/periodes.png" width="600" height="auto">
+<img src="https://github.com/gitfrid/virus4spread/blob/5892c33c2a3a4e6ceb4538cf6b3e5cf4907eb2df/VirusSpreadDokumentation/ModelRules/periodes.png" width="600" height="auto">
 </font></p>
 <p style="line-height: 100%; margin-bottom: 0cm;" lang="en-GB"><br>
 </p>
