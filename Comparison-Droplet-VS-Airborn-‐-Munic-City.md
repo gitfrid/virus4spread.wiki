@@ -14,52 +14,62 @@ The Population density of the example corresponds to Munich City.
 <br>[Or download the animated GIF recording here](https://github.com/gitfrid/virus4spread/tree/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples)<br>
 <br>
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spreadMunicDroplet_small.gif" width="1200" height="auto">
-<br>
-<br>
+
 ### **Droplet Sample** ###
-<br> 
+
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_MunicDroplet.png" width="800" height="auto">
 <br>
 <br>
+
 ### **Droplet Sample detail 1**
-<br>
+
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_MunicDroplet_detail1.png" width="800" height="auto">
 <br>
 <br>
+
 ## **Simulation Airborne Sample** 
+
 <br> wait while the simulation loads
 <br>[Or download the animated GIF recording here](https://github.com/gitfrid/virus4spread/tree/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples)<br>
 <br>
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spreadMunicAirborne_small.gif" width="1200" height="auto">
-<br>
-<br>
+
 ### **Airborne Sample** ###
-<br> 
+
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_MunicDroplet.png" width="800" height="auto">
 <br>
 <br>
+
 ### **Airborne Sample detail 1**
-<br>
+
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_MunicAirborne_detail1.png" width="800" height="auto">
 <br>
 <br>
 
 ## **Settings**
-<br>
-<br>
+
+<br>The parameter settings of the example are listed below.
+<br>The different settings Droplet vs. Airborne are marked in yellow.
+<br>The grid 2000x2000 points with 19200 persons corresponds to the density of the city of Munich.
+
+**Important parameters Person:**
+* Latency time 2 days
+* Infection time 9 days
+* Immunity period for re-infection 155 days
+* Re-infection rate 11%.
+
+**Virus parameters:**
+* Duration of virus infection 
+<br>Is the duration during which a virus can be infectious, i.e. does not decay.
+
+* Number of viruses that multiply per iteration.
+* Virus reproduction rate 100% 
+<br>Means, during a person's infection phase, a new virus is reproduced at the person's
+current coordinate, 
+<br>approximately every other day/iteration.
 
 
+The virus parameters are purely random assumptions as I have not found any data on them.
+<br>The last two values simulate the assumption that viruses reproduce at a certain number and rate over the infection period.
 
-
-### **Sample detail 1**
-<br>
-<img src="https://github.com/gitfrid/virus4spread/blob/cbb5aafd0013ba657c6d9457e5fdd46be8050021/VirusSpreadDokumentation/samples/Virus4spread_Sample_detail1.png" width="800" height="auto">
-<br>
-<br>
-
-### **Sample1 detail 2**
-<br>
-<img src="https://github.com/gitfrid/virus4spread/blob/cbb5aafd0013ba657c6d9457e5fdd46be8050021/VirusSpreadDokumentation/samples/Virus4spread_Sample_detail2.png" width="800" height="auto">
-<br>
-<br>
 
