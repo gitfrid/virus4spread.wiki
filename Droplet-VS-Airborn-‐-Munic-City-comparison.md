@@ -70,7 +70,7 @@ current coordinate,
 
 
 The virus parameters are purely random assumptions as I have not found any data on them.
-<br>The last two values simulate the assumption that viruses reproduce at a certain number and rate over the infection period.
+<br>The last two values simulate the assumption that viruses are reproduced at a certain number and rate over the infection period.
 <br>
 <br>
 
