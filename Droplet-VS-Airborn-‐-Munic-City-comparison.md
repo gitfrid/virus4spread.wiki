@@ -36,7 +36,7 @@ The Population density of the example corresponds to Munich City.
 
 ### **Airborne Sample** ###
 
-<img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_MunicDroplet.png" width="800" height="auto">
+<img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_MunicAirborne.png" width="800" height="auto">
 <br>
 <br>
 
