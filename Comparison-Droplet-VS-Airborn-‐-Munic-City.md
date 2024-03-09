@@ -71,6 +71,8 @@ current coordinate,
 
 The virus parameters are purely random assumptions as I have not found any data on them.
 <br>The last two values simulate the assumption that viruses reproduce at a certain number and rate over the infection period.
+<br>
+<br>
 
 ## **Settings Droplet vs. Airborne**
 
@@ -78,6 +80,13 @@ The different settings are marked in yellow
 
 <img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/Virus4spread_Settings_Munic_Airborne_VS_Droplet.png" width="800" height="auto">
 <br>
+
+## **Legend**
+<br>
+<img src="https://github.com/gitfrid/virus4spread/blob/1a2281b5fdc28ca751107b635b76ba9fab134441/VirusSpreadDokumentation/samples/legend.png" width="300" height="auto">
+<br>
+
+
 
 
 
