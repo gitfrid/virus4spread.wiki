@@ -1,4 +1,4 @@
-## **Comparison Droplet VS Airborn smaple**
+## **Droplet VS Airborn comparison smaple**
 <br>
 
 The following example compares the droplet vs airborne theory.
