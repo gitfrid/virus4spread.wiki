@@ -2,7 +2,7 @@
 <br>
 
 **All oscillations ocuuring seem to be damped**
-<br>**Assuming one iteration as one day, it would show 34 years.**
+<br>**Assuming one iteration as one day, the example would show 34 years.**
 
 <br>
 
