@@ -1,7 +1,8 @@
 ## **Damped example Munic-Airborne**
 <br>
-** All oscillations ocuuring seem to be damped ** 
-<br>
+
+**All oscillations ocuuring seem to be damped**
+<br>**Assuming one iteration as one day, it would show 34 years.**
 
 <br>
 
