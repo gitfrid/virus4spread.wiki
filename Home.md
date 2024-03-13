@@ -46,5 +46,5 @@ Rendering changed from SkiaSharp Library to Fast Bitmap for less overhad.
 **Performance To Doos**
 <br>When using a large 3000x3000 raster field or a large number of viruses/humans, the APP no longer responds.
 <br>Performance optimisation
-<br>Long loading time when initializing FastBitmap with a large grid field.<br>
+<br>Long initial loading time when initializing FastBitmap with a large grid field.<br>
 
