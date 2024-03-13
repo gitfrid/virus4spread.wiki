@@ -1,7 +1,7 @@
 ## **Lockdown permanent example Munic Airborne**
 <br>
 If the movement of people is almost completely permanent restricted, the oscillation is interrupted and the curve drops sharply, 
-<br>Then the oscillation returns at lower level.
+Then the oscillation returns at lower level.
 <br>
 <br>
 
