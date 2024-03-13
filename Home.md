@@ -11,7 +11,7 @@ So what is special about this simulation?
 Most other simulations already assume the droplet theory, this one does not.
 
 **Forked from virus3spread and implemented a very simple virus reproduction and immune system.**
-**With some biger Changes - see below**
+<br>**With some biger Changes - see below**
 
 **For certain parameters, a damped oscillation results solely from the internal properties of this simple model.**
 <br>
