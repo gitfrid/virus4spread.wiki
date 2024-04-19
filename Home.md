@@ -1,15 +1,20 @@
 ## virus4spread virus distribution model-simulation
 <br>
 
-**This project is canceled, after I was pointed out to the following:**
+**This project is holded, after I was pointed out to following:**
+
+None of those three imaginary states (Latency, Infectious, Immunity) describe in any manner any real physical/biological system. 
 <br>
-<br>None of those three imaginary states (Latency, Infectious, Immunity) describe in any manner any real physical/biological system. 
-<br>Contagions doesn't work that way (like petri dishes). 
+Contagions doesn't work that way (like petri dishes reductionism). 
 <br>
-<br>For the most part viruses are already ubiquitous at very low prevalence.
+<br>
+For the most part viruses are already ubiquitous at very low prevalence.
 <br>
 All viruses are beneficial at different levels of expression/prevalence. Same as bacteria. 
 <br>Only when the dynamical system loses its capacity for information transfer, pathogenic viruses proliferate causing harm.
+<br>They are important components of the ecosystem that have a necessary biological function, 
+such as building networks for the transmission of information in this system.
+<br>
 <br>
 <br>
 **An attempt to  DR Clare Craig's hypothesis about airborne virus contagion -> Book Expired.**
