@@ -1,7 +1,7 @@
 ## virus4spread virus distribution model-simulation
 <br>
 
-**This project is canceled, after I was pointed out to following:**
+**This project is canceled, after I was pointed out to the following:**
 <br>None of those three imaginary states (Latency, Infectious, Immunity) describe in any manner any real physical/biological system. 
 <br>
 Contagions doesn't work that way (like petri dishes). 
